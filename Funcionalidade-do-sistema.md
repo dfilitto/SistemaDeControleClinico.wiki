@@ -1,4 +1,3 @@
-Objetivo do sistema
-Publico alvo
-Funcionalidades
-Cadastro, consultas, relatório, etc...
+# Funcionalidades do sistema
+O sistema deverá controlar todas as funcionalidades de uma clínica que atenda diversos segmentos da área da saúde e estética.
+O sistema possuirá [cadastros](https://github.com/dfilitto/SistemaDeControleClinico/wiki/Cadastros-do-Sistema), consultas, relatório, etc...
