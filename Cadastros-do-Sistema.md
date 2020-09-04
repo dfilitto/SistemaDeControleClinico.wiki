@@ -20,7 +20,7 @@ Cadastro da pessoa responsável pelo cliente/paciente que possuam uma idade infe
 Cadastro dos usuários que irão utilizar/gerenciar o sistema. O cadastro deverá possuir os seguintes campos: Código, Nome, e-mail, endereço (rua, número do imóvel, bairro, cep, cidade, estado, complemento), telefone, celular, senha de acesso, nível de acesso, cpf, rg.
 
 ### Exames clínicos
-Cadastro dos exames que os clientes entregam para o profissional para analisar o caso dos mesmos. O cadastro deverá possuir os seguintes campos: Código, descrição do exame, imagem do exame, analise do exame, dono do exame (código do cliente).
+Cadastro dos exames que os clientes entregam para o profissional para analisar o caso dos mesmos. O cadastro deverá possuir os seguintes campos: Código, titulo, imagem do exame, analise do exame, dono do exame (código do cliente).
 
 
 
